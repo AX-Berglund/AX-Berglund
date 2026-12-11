@@ -12,6 +12,12 @@ small model gets you compared to a large one.
 
 ### Recent work
 
+**[app-review-preflight](https://github.com/AX-Berglund/app-review-preflight)** — reads a
+built iOS archive and reports what Apple's submission gates will ask about: what the build
+ships, what changed since the last release, verdicts from a rule pack that cites Apple's own
+pages, and an intake pack written for whoever signs off. Most of the work turned out to be
+deciding what counts as a finding, not finding it.
+
 **[speakerdex](https://github.com/AX-Berglund/speakerdex)** — speaker diarization tells
 you *someone* spoke; it doesn't tell you *who*, and it forgets between files. speakerdex
 is a local voice registry that resolves per-file speaker clusters to persistent named
